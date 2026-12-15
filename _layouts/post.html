@@ -1,4 +1,9 @@
+{% comment %}Layout for individual diary posts{% endcomment %}
 <article class="post-article">
+
+    <a class="back-to-diary" href="{{ '/nhat-ky/' | relative_url }}">
+        <span aria-hidden="true">←</span> Quay lại nhật ký
+    </a>
 
     {% if page.image %}
     <div class="post-cover">
