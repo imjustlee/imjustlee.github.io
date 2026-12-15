@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Tại sao sự thay đổi của Twice là điều tất yếu?"
+image: /assets/images/twice.jpg
 ---
 > Bài viết này là góc nhìn, quan điểm cá nhân của mình dựa trên những thông tin, quá trình tìm hiểu nhóm nhạc Twice và không có mục đích công kích bất kỳ một cá nhân nào! 
 
@@ -108,7 +109,7 @@ Không có một concept nào có thể duy trì sức hút mãi mãi. Những g
 
 Nếu Twice cứ theo đuổi mãi hình tượng dễ thương? Liệu fan còn nhiệt tình đón nhận như hồi trước? Tôi cũng rất nhớ Twice trong quá khứ nhưng sự thay đổi của họ lại là thứ khiến tôi luôn tò mò liệu họ sẽ thử nghiệm những gì mà lúc trước tôi đã mường tượng họ sẽ trông như thế nào khi thực hiện những điều này. Điều đó thôi thúc tôi luôn mong chờ những sản phẩm mới từ họ.
 
-### Thứ ba, mục tiêu phát triển của một nhóm nhạc lâu năm cũng khác với thời điểm mới debutc###
+### Thứ ba, mục tiêu phát triển của một nhóm nhạc lâu năm cũng khác với thời điểm mới debut ###
 
 Khi mới ra mắt, Twice cần chứng minh bản thân và xây dựng tên tuổi. Khi đã có vị thế, nhóm có thể tập trung hơn vào việc phát triển thương hiệu, mở rộng thị trường, hoạt động cá nhân và duy trì sự nghiệp lâu dài.
 
