@@ -9,6 +9,34 @@
         <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
         <link rel="icon" href="{{ '/favicon.ico' | relative_url }}" type="image/x-icon">
         <link rel="stylesheet" href="{{ '/main.css' | relative_url }}">
+
+        <script type="application/ld+json">
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "WebSite",
+              "@id": "{{ '/' | absolute_url }}#website",
+              "url": "{{ '/' | absolute_url }}",
+              "name": "{{ site.title | escape }}",
+              "description": "{{ site.description | strip_newlines | escape }}",
+              "inLanguage": "vi-VN",
+              "publisher": {
+                "@id": "{{ '/' | absolute_url }}#author"
+              }
+            },
+            {
+              "@type": "Person",
+              "@id": "{{ '/' | absolute_url }}#author",
+              "name": "Imjustlee",
+              "url": "{{ '/about/' | absolute_url }}",
+              "sameAs": [
+                "https://github.com/imjustlee"
+              ]
+            }
+          ]
+        }
+        </script>
     </head>
     <body class="{% if page.layout == 'post' %}post-page{% else %}normal-page{% endif %}">
         <header class="site-header">
