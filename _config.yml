@@ -5,5 +5,3 @@ baseurl: ""
 
 markdown: kramdown
 permalink: /:title/
-plugins:
-  - jekyll-sitemap
